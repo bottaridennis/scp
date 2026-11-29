@@ -153,7 +153,10 @@ export default function App() {
                 </a>
                 .
               </p>
-              <p className="flex items-center gap-4">
+              <p className="flex flex-wrap items-center gap-4">
+                <a href="terminale/" className="underline hover:text-ink" title="Gioco: la postazione T-03 del Sito-47">
+                  Terminale T-03 →
+                </a>
                 <a href={href.licenses()} className="underline hover:text-ink">
                   Licenze e crediti
                 </a>
